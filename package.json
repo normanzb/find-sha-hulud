@@ -1,19 +1,21 @@
 {
-  "name": "find-shahulu",
+  "name": "find-shahulud",
   "version": "1.0.0",
-  "description": "Script to check for bun_environment.js and verify package dependencies",
+  "description": "Script to check for signs of shahulud bun_environment.js and verify package dependencies",
   "type": "module",
   "main": "check-packages.ts",
   "scripts": {
-    "check": "tsx check-packages.ts"
+    "find-shahulud": "tsx check-packages.ts"
+  },
+  "bin": {
+    "find-shahulud": "bin.js"
   },
   "dependencies": {
-    "glob": "^11.0.0"
+    "glob": "^13.0.0",
+    "tsx": "^4.20.6"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "tsx": "^4.7.0",
-    "typescript": "^5.3.0"
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
   }
 }
-

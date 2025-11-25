@@ -7,25 +7,20 @@ This AI generated script checks for possible [sha hulud signs](https://socket.de
 
 ## Installation
 
+`cd` into the repo folder
+
 ```bash
-npm install
+npm install -g ./
 # or
-pnpm install
+pnpm install -g ./
 # or
-bun install
+bun install -g ./
 ```
 
 ## Usage
 
-```bash
-npm run check
-# or
-pnpm check
-# or
-bun run check
-# or directly with tsx
-npx tsx check-packages.ts
-```
+1. Install this package globally
+2. run `find-shahulud` within your repo
 
 ## What it does
 
